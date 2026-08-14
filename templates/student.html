@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Student Data</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1>Student Data</h1>
+
+    <form id="student-form">
+
+        <label>
+            ID:
+            <input
+                type="number"
+                id="student_id"
+                name="student_id"
+                required
+            >
+        </label>
+
+        <br><br>
+
+        <label>
+            Name:
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+            >
+        </label>
+
+        <br><br>
+
+        <label>
+            Email:
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required
+            >
+        </label>
+
+        <br><br>
+
+        <label>
+            Phone:
+            <input
+                type="text"
+                id="phone"
+                name="phone"
+                required
+            >
+        </label>
+
+        <br><br>
+
+        <button type="submit">
+            Upload Data
+        </button>
+
+    </form>
+
+
+    <h2>Students</h2>
+
+    <ul id="students-list"></ul>
+
+
+    <script src="/static/student.js"></script>
+
+</body>
+
+</html>
